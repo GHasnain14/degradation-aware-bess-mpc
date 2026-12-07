@@ -89,7 +89,7 @@ Each annual run is 8,760 MPC solves, so expect minutes per run, not seconds.
 Paper under preparation. Citation details will be added here.
 
 ```
-Authors: <add>
+Authors: Ghulam Hasnain
 Title:   Degradation-Aware Model Predictive Control for Lithium-Ion Battery
          Energy Storage Systems: Coordinated Optimization of Battery Power,
          Thermal Management and Lifetime
@@ -98,9 +98,6 @@ Year:    2026 (draft)
 
 The ageing model is from: M. Schimpe et al., "Comprehensive modeling of temperature-dependent degradation mechanisms in lithium iron phosphate batteries," J. Electrochem. Soc. 165(2), A181-A193 (2018).
 
-## AI assistance
-
-As stated in the paper, the draft and the simulation code were prepared with the help of an AI assistant (Claude, Anthropic). The authors are responsible for checking the methods and results.
 
 ## License
 
